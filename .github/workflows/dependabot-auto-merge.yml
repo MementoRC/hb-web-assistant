@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: Claire-s-Monster/ci-framework/.github/workflows/reusable-dependabot-auto-merge.yml@eb6a0d101f81aad634dde62f96423d166f323ff6 # v5.3.0
+    uses: Claire-s-Monster/ci-framework/.github/workflows/reusable-dependabot-auto-merge.yml@f926ba104f31fab7fa172df6348a9dc3f1728516 # v5.6.0
     with:
       require-app-token: true
     secrets:
